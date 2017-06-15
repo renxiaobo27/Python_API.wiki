@@ -2,18 +2,20 @@ Welcome to the Python_API wiki!
 
 
 # Dataset structure
-Aaron_Eckhart
-    Aaron_Eckhart_0001.jpg
+Each person has one folder named person name. Put images inside the folder using format foldername+'_'+%04d
+Example:
 
-Aaron_Guiel
-    Aaron_Guiel_0001.jpg
+People_Name_1
+   People_Name_1_0001.png
+   People_Name_1_0002.png
 
-Aaron_Patterson
-    Aaron_Patterson_0001.jpg
+People_Name_2
+   People_Name_2_0001.png
+   People_Name_2_0002.png
 
-Aaron_Peirsol
-    Aaron_Peirsol_0001.jpg
-    Aaron_Peirsol_0002.jpg
-    Aaron_Peirsol_0003.jpg
-    Aaron_Peirsol_0004.jpg
-    ...
+bobo
+   bobo_0001.png
+   bobo_0002.png
+   ...
+
+
